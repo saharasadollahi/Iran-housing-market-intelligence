@@ -1,0 +1,64 @@
+{
+  "version": "final-environment-snapshot-v1.0",
+  "generated_at_utc": "2026-08-13T13:15:08.953743+00:00",
+  "overall_status": "PASS",
+  "python": {
+    "version": "3.12.7",
+    "implementation": "CPython",
+    "major_minor": "3.12"
+  },
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "architecture": "64bit"
+  },
+  "core_distributions": {
+    "polars": "1.43.2",
+    "pyarrow": "25.0.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1",
+    "PyYAML": "6.0.3",
+    "psutil": "7.2.2",
+    "joblib": "1.5.3",
+    "jupyter": "1.1.1",
+    "pytest": "9.1.1",
+    "fastapi": "0.141.1",
+    "uvicorn": "0.52.1"
+  },
+  "missing_core_distributions": [],
+  "requirements": {
+    "path": "requirements.txt",
+    "present": true,
+    "sha256": "af8ce753a6e6a68397280cecf6a69a30920fd9b7cfde21d6992153d73912a0e6",
+    "declared_distributions": {
+      "polars": "1.43.2",
+      "pyarrow": "25.0.1",
+      "pandas": "3.0.5",
+      "numpy": "2.5.2",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.0",
+      "matplotlib": "3.11.1",
+      "PyYAML": "6.0.3",
+      "psutil": "7.2.2",
+      "jupyter": "1.1.1",
+      "pytest": "9.1.1",
+      "fastapi": "0.141.1",
+      "uvicorn": "0.52.1",
+      "joblib": "1.5.3"
+    },
+    "missing_declared_distributions": []
+  },
+  "privacy_contract": {
+    "username_recorded": false,
+    "home_directory_recorded": false,
+    "working_directory_recorded": false,
+    "interpreter_absolute_path_recorded": false,
+    "environment_variables_recorded": false,
+    "secrets_or_tokens_recorded": false
+  },
+  "interpretation": "This artifact records runtime/library versions for reproducibility. A REVIEW indicates one or more declared/core distributions were not resolvable through importlib.metadata; it does not change analytical results."
+}

@@ -1,0 +1,213 @@
+{
+  "notebook_contract": "ihmi-final-analysis-four-pipeline-v4.3-light",
+  "project_root": ".",
+  "pipeline_manifest": "outputs/qa/final_pipeline/final_pipeline_manifest.json",
+  "four_pipeline_mapping": {
+    "pipeline_1": "milestone_1",
+    "pipeline_2": "milestone_2",
+    "pipeline_3": "milestone_3",
+    "pipeline_4": "milestone_4"
+  },
+  "required_acceptance_pass": true,
+  "automatic_submission_checklist_pass": true,
+  "pipeline_acceptance": [
+    {
+      "acceptance_item": "Pipeline 1 / M1",
+      "passed": true,
+      "evidence": "M1 PASS + M2 entry ready",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Pipeline 2 / M2",
+      "passed": true,
+      "evidence": "status=REVIEW; ready=True; critical=0",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Pipeline 3 / M3",
+      "passed": true,
+      "evidence": "analysis_populations, spatial_quality, market_map, monthly_market, market_temperature, price_drivers, seller_type, text_signals, segmentation",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Pipeline 4 / M4 Gold",
+      "passed": true,
+      "evidence": "marts=10; dimensions=5; relationships=13",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Full canonical runner",
+      "passed": true,
+      "evidence": "PASS",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Environment snapshot",
+      "passed": true,
+      "evidence": "PASS",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Statistical governance",
+      "passed": true,
+      "evidence": "final_reporting governance artifacts",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Executive Summary generated",
+      "passed": true,
+      "evidence": "reports/final/Executive_Summary.md",
+      "status": "PASS"
+    },
+    {
+      "acceptance_item": "Technical Report generated",
+      "passed": true,
+      "evidence": "reports/final/Technical_Report.md",
+      "status": "PASS"
+    }
+  ],
+  "automatic_submission_checklist": [
+    {
+      "checklist_item": "Restart and Run All succeeds",
+      "passed": true,
+      "evidence": "final_pipeline_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Currency and units documented",
+      "passed": true,
+      "evidence": "Pipeline 2 currency + contract",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Data Dictionary complete",
+      "passed": true,
+      "evidence": "shared dictionary covers Raw schema",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Missing strategy documented",
+      "passed": true,
+      "evidence": "missingness_action_table.csv",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Persian/Arabic standardization documented",
+      "passed": true,
+      "evidence": "standardization_summary.csv",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Price regimes separated",
+      "passed": true,
+      "evidence": "price_regime_review_summary.csv",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Raw/probable duplicate evidence",
+      "passed": true,
+      "evidence": "duplicate summary + supply impact",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Advanced Entity Resolution evidence",
+      "passed": true,
+      "evidence": "M2 duplicate/entity-resolution summary + supply impact",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Group-aware outlier policy",
+      "passed": true,
+      "evidence": "outlier summary + sensitivity",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Rent/deposit sensitivity",
+      "passed": true,
+      "evidence": "low/base/high config scenarios",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Neighborhood ranking minimum-N evidence",
+      "passed": true,
+      "evidence": "reliable_neighborhood_ranking.csv",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Coordinates validated before mapping",
+      "passed": true,
+      "evidence": "spatial_quality_summary.csv",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Advanced Spatial Analysis evidence",
+      "passed": true,
+      "evidence": "ADM2 PIP + reverse-geocode/spatial QA evidence",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Supply before/after dedup compared",
+      "passed": true,
+      "evidence": "monthly supply figure",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Controlled amenity/driver analysis",
+      "passed": true,
+      "evidence": "controlled Ridge + held-out diagnostics",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "AVM Error Analysis evidence",
+      "passed": true,
+      "evidence": "avm_error_analysis.csv",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Text manual validation",
+      "passed": true,
+      "evidence": "precision summary + controlled signals",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Segments named/profiled",
+      "passed": true,
+      "evidence": "segment_profile.csv",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Asking-price limitation stated",
+      "passed": true,
+      "evidence": "notebook + both final reports",
+      "status": "PASS"
+    },
+    {
+      "checklist_item": "Dashboard mandatory filters",
+      "passed": true,
+      "evidence": "observed=['city', 'minimum_valid_listings', 'month', 'neighborhood', 'price_regime', 'property', 'user_type']",
+      "status": "PASS"
+    }
+  ],
+  "manual_submission_checks": [
+    {
+      "checklist_item": "Executive Summary is 2–3 pages",
+      "status": "MANUAL_RENDER_CHECK",
+      "evidence": "Render reports/final/Executive_Summary.md in the submission format and confirm pagination."
+    },
+    {
+      "checklist_item": "No secrets or personal paths",
+      "status": "PREVALIDATED",
+      "evidence": "Repository static/credential scan was completed during technical closeout; rerun outside the notebook only if repository files change."
+    },
+    {
+      "checklist_item": "Video is <= 10 minutes",
+      "status": "MANUAL",
+      "evidence": "Confirm final video duration."
+    },
+    {
+      "checklist_item": "All members can defend code/results",
+      "status": "MANUAL",
+      "evidence": "Complete team rehearsal / defense readiness check."
+    }
+  ]
+}

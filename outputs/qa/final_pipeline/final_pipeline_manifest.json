@@ -1,0 +1,225 @@
+{
+  "version": "final-pipeline-orchestrator-v1.1-governance-environment",
+  "started_at_utc": "2026-08-13T13:10:09.913848+00:00",
+  "ended_at_utc": "2026-08-13T13:15:15.924725+00:00",
+  "status": "PASS",
+  "start_at": "m1",
+  "stop_after": "reports",
+  "rebuild_silver": false,
+  "dry_run": false,
+  "stages": [
+    {
+      "stage_id": "m1_data_loading",
+      "group": "m1",
+      "command": "python -m src.milestone_1.data_loading.data_loading",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 1.292
+    },
+    {
+      "stage_id": "m1_documentation",
+      "group": "m1",
+      "command": "python -m src.milestone_1.documentation.data_documentation",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 1.408
+    },
+    {
+      "stage_id": "m1_data_audit",
+      "group": "m1",
+      "command": "python -m src.milestone_1.audit.data_audit",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 27.892
+    },
+    {
+      "stage_id": "m1_closeout",
+      "group": "m1",
+      "command": "python -m src.milestone_1.milestone1_closeout",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 1.613
+    },
+    {
+      "stage_id": "m2_silver_master",
+      "group": "m2",
+      "command": "reuse existing reviewed data/silver/silver_master.parquet",
+      "status": "REUSED",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "stage_id": "m2_closeout",
+      "group": "m2",
+      "command": "python -m src.milestone_2.milestone2_closeout",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 0.887
+    },
+    {
+      "stage_id": "m3_analysis_populations",
+      "group": "m3",
+      "command": "python -m src.milestone_3.analysis_populations.analysis_populations",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 2.626
+    },
+    {
+      "stage_id": "m3_spatial_quality",
+      "group": "m3",
+      "command": "python -m src.milestone_3.spatial_quality.spatial_quality --boundary-geojson C:\\IHMI\\iran-housing-market-intelligence\\external_data\\reference\\geoboundaries_irn_adm2.geojson --boundary-sample-size 5000 --boundary-metadata-json C:\\IHMI\\iran-housing-market-intelligence\\external_data\\reference\\geoboundaries_irn_adm2_metadata.json --reverse-geocode-sample-size 80 --reverse-geocode-replay-sample C:\\IHMI\\iran-housing-market-intelligence\\outputs\\qa\\milestone_3\\spatial_quality\\reverse_geocode_validation_sample.csv",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 11.037
+    },
+    {
+      "stage_id": "m3_market_map",
+      "group": "m3",
+      "command": "python -m src.milestone_3.market_map.market_map",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 8.998
+    },
+    {
+      "stage_id": "m3_monthly_market",
+      "group": "m3",
+      "command": "python -m src.milestone_3.monthly_market.monthly_market_summary",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 6.621
+    },
+    {
+      "stage_id": "m3_market_temperature",
+      "group": "m3",
+      "command": "python -m src.milestone_3.market_temperature.market_temperature",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 30.326
+    },
+    {
+      "stage_id": "m3_analysis_ready",
+      "group": "m3",
+      "command": "python -m src.milestone_3.price_drivers.analysis_ready_features",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 1.176
+    },
+    {
+      "stage_id": "m3_price_drivers",
+      "group": "m3",
+      "command": "python -m src.milestone_3.price_drivers.price_drivers",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 124.349
+    },
+    {
+      "stage_id": "m3_price_driver_figures",
+      "group": "m3",
+      "command": "python -m src.milestone_3.price_drivers.price_driver_figures",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 5.989
+    },
+    {
+      "stage_id": "m3_seller_type",
+      "group": "m3",
+      "command": "python -m src.milestone_3.seller_type_comparison.seller_type_comparison",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 25.582
+    },
+    {
+      "stage_id": "m3_text_features",
+      "group": "m3",
+      "command": "python -m src.milestone_3.text_analysis.text_features",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 3.75
+    },
+    {
+      "stage_id": "m3_text_manual_validation_gate",
+      "group": "m3",
+      "command": "validate outputs/qa/milestone_3/text_analysis/keyword_precision_summary.csv",
+      "status": "PASS",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "stage_id": "m3_text_price_signals",
+      "group": "m3",
+      "command": "python -m src.milestone_3.text_analysis.text_price_signals",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 11.566
+    },
+    {
+      "stage_id": "m3_market_segmentation",
+      "group": "m3",
+      "command": "python -m src.milestone_3.market_segmentation.market_segmentation",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 28.654
+    },
+    {
+      "stage_id": "m3_closeout",
+      "group": "m3",
+      "command": "python -m src.milestone_3.milestone3_closeout",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 0.949
+    },
+    {
+      "stage_id": "m4_gold_build_and_qa",
+      "group": "m4",
+      "command": "python -m src.milestone_4.gold.run_m4_gold --reset-gold-structure --reset-dashboard-metadata",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 3.337
+    },
+    {
+      "stage_id": "report_environment_snapshot",
+      "group": "reports",
+      "command": "python -m src.final_reporting.environment_snapshot",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 1.112
+    },
+    {
+      "stage_id": "report_statistical_governance",
+      "group": "reports",
+      "command": "python -m src.final_reporting.statistical_governance",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 2.118
+    },
+    {
+      "stage_id": "report_executive_summary",
+      "group": "reports",
+      "command": "python -m src.final_reporting.build_executive_summary",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 2.963
+    },
+    {
+      "stage_id": "report_technical_report",
+      "group": "reports",
+      "command": "python -m src.final_reporting.build_technical_report",
+      "status": "PASS",
+      "return_code": 0,
+      "elapsed_seconds": 1.744
+    }
+  ],
+  "error": null,
+  "contracts": {
+    "orchestration_only": true,
+    "business_logic_duplicated_in_runner": false,
+    "final_notebook_may_call_runner": true,
+    "api_not_run_here": true
+  },
+  "expected_final_outputs": {
+    "gold_qa": "data/gold/qa/gold_qa_manifest.json",
+    "environment_versions": "outputs/qa/final_pipeline/environment_versions.json",
+    "statistical_governance_manifest": "outputs/qa/final_reporting/statistical_governance_manifest.json",
+    "statistical_governance_checks": "outputs/qa/final_reporting/statistical_governance_checks.csv",
+    "executive_summary": "reports/final/Executive_Summary.md",
+    "technical_report": "reports/final/Technical_Report.md"
+  }
+}

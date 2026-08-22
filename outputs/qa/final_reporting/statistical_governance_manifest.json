@@ -1,0 +1,234 @@
+{
+  "version": "final-statistical-governance-v1.0",
+  "status": {
+    "overall_status": "PASS",
+    "ready": true,
+    "critical_failures": 0,
+    "review_count": 0,
+    "check_count": 9
+  },
+  "elapsed_seconds": 0.208,
+  "contracts": {
+    "documentation_only": true,
+    "refits_models": false,
+    "recomputes_analytical_estimates": false,
+    "writes_silver": false,
+    "writes_gold": false,
+    "writes_dashboard": false,
+    "creates_new_professor_facing_report": false,
+    "intended_consumers": [
+      "notebooks/final_analysis.ipynb",
+      "src/final_reporting/build_technical_report.py",
+      "src/final_reporting/build_executive_summary.py (summary-level only, if needed)"
+    ]
+  },
+  "outputs": {
+    "statistical_method_map": "outputs/tables/final_reporting/statistical_method_map.csv",
+    "robustness_sensitivity_matrix": "outputs/tables/final_reporting/robustness_sensitivity_matrix.csv",
+    "statistical_readiness_matrix": "outputs/tables/final_reporting/statistical_readiness_matrix.csv",
+    "statistical_design_summary": "outputs/tables/final_reporting/statistical_design_summary.csv",
+    "checks": "outputs/qa/final_reporting/statistical_governance_checks.csv"
+  },
+  "artifact_inventory": {
+    "quality_gate": {
+      "resolved_path": "outputs/tables/milestone_2/quality_gate/quality_gate_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_2/quality_gate/quality_gate_summary.csv"
+      ]
+    },
+    "duplicate_summary": {
+      "resolved_path": "outputs/tables/milestone_2/duplicates/duplicate_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_2/duplicates/duplicate_summary.csv"
+      ]
+    },
+    "duplicate_supply_impact": {
+      "resolved_path": "outputs/tables/milestone_2/duplicates/duplicate_supply_impact.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_2/duplicates/duplicate_supply_impact.csv"
+      ]
+    },
+    "outlier_summary": {
+      "resolved_path": "outputs/tables/milestone_2/outliers/outlier_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_2/outliers/outlier_summary.csv"
+      ]
+    },
+    "outlier_sensitivity": {
+      "resolved_path": "outputs/tables/milestone_2/outliers/outlier_sensitivity.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_2/outliers/outlier_sensitivity.csv"
+      ]
+    },
+    "final_metrics": {
+      "resolved_path": "outputs/tables/milestone_2/final_metrics/final_metric_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_2/final_metrics/final_metric_summary.csv"
+      ]
+    },
+    "monthly_price": {
+      "resolved_path": "outputs/tables/milestone_3/monthly_market/monthly_price_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_3/monthly_market/monthly_price_summary.csv"
+      ]
+    },
+    "market_temperature_sensitivity": {
+      "resolved_path": "outputs/qa/milestone_3/market_temperature/market_temperature_sensitivity.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/market_temperature/market_temperature_sensitivity.csv",
+        "outputs/tables/milestone_3/market_temperature/market_temperature_sensitivity.csv"
+      ]
+    },
+    "market_temperature_manifest": {
+      "resolved_path": "outputs/qa/milestone_3/market_temperature/market_temperature_manifest.json",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/market_temperature/market_temperature_manifest.json",
+        "outputs/tables/milestone_3/market_temperature/market_temperature_manifest.json"
+      ]
+    },
+    "price_driver_diagnostics": {
+      "resolved_path": "outputs/tables/milestone_3/price_drivers/price_driver_model_diagnostics.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_3/price_drivers/price_driver_model_diagnostics.csv"
+      ]
+    },
+    "price_driver_importance": {
+      "resolved_path": "outputs/tables/milestone_3/price_drivers/price_driver_permutation_importance.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_3/price_drivers/price_driver_permutation_importance.csv"
+      ]
+    },
+    "price_driver_manifest": {
+      "resolved_path": "outputs/qa/milestone_3/price_drivers/price_driver_manifest.json",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/price_drivers/price_driver_manifest.json",
+        "outputs/tables/milestone_3/price_drivers/price_driver_manifest.json"
+      ]
+    },
+    "seller_summary": {
+      "resolved_path": "outputs/tables/milestone_3/seller_type_comparison/seller_type_comparison_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_3/seller_type_comparison/seller_type_comparison_summary.csv"
+      ]
+    },
+    "seller_manifest": {
+      "resolved_path": "outputs/qa/milestone_3/seller_type_comparison/seller_type_manifest.json",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/seller_type_comparison/seller_type_manifest.json",
+        "outputs/qa/milestone_3/seller_type_comparison/seller_type_comparison_manifest.json"
+      ]
+    },
+    "text_summary": {
+      "resolved_path": "outputs/tables/milestone_3/text_analysis/text_signal_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_3/text_analysis/text_signal_summary.csv"
+      ]
+    },
+    "text_precision": {
+      "resolved_path": "outputs/qa/milestone_3/text_analysis/keyword_precision_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/text_analysis/keyword_precision_summary.csv",
+        "outputs/tables/milestone_3/text_analysis/keyword_precision_summary.csv"
+      ]
+    },
+    "text_manifest": {
+      "resolved_path": "outputs/qa/milestone_3/text_analysis/text_signal_manifest.json",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/text_analysis/text_signal_manifest.json",
+        "outputs/tables/milestone_3/text_analysis/text_signal_manifest.json"
+      ]
+    },
+    "segment_profile": {
+      "resolved_path": "outputs/tables/milestone_3/market_segmentation/segment_profile.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_3/market_segmentation/segment_profile.csv"
+      ]
+    },
+    "segment_manifest": {
+      "resolved_path": "outputs/qa/milestone_3/market_segmentation/segmentation_manifest.json",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/market_segmentation/segmentation_manifest.json",
+        "outputs/tables/milestone_3/market_segmentation/segmentation_manifest.json"
+      ]
+    },
+    "cluster_diagnostics": {
+      "resolved_path": "outputs/qa/milestone_3/market_segmentation/cluster_selection_diagnostics.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/qa/milestone_3/market_segmentation/cluster_selection_diagnostics.csv",
+        "outputs/tables/milestone_3/market_segmentation/cluster_selection_diagnostics.csv"
+      ]
+    },
+    "spatial_summary": {
+      "resolved_path": "outputs/tables/milestone_3/spatial_quality/spatial_quality_summary.csv",
+      "exists": true,
+      "candidates": [
+        "outputs/tables/milestone_3/spatial_quality/spatial_quality_summary.csv"
+      ]
+    },
+    "gold_price_regime": {
+      "resolved_path": "data/gold/dimensions/dim_price_regime.parquet",
+      "exists": true,
+      "candidates": [
+        "data/gold/dimensions/dim_price_regime.parquet"
+      ]
+    },
+    "gold_qa_manifest": {
+      "resolved_path": "data/gold/qa/gold_qa_manifest.json",
+      "exists": true,
+      "candidates": [
+        "data/gold/qa/gold_qa_manifest.json"
+      ]
+    },
+    "technical_report": {
+      "resolved_path": "reports/final/Technical_Report.md",
+      "exists": true,
+      "candidates": [
+        "reports/final/Technical_Report.md"
+      ]
+    },
+    "data_dictionary": {
+      "resolved_path": "docs/data_dictionary.csv",
+      "exists": true,
+      "candidates": [
+        "docs/data_dictionary.csv",
+        "outputs/tables/milestone_1/data_dictionary.csv",
+        "outputs/tables/data_dictionary.csv"
+      ]
+    },
+    "settings": {
+      "resolved_path": "config/settings.yaml",
+      "exists": true,
+      "candidates": [
+        "config/settings.yaml",
+        "config/settings.yml"
+      ]
+    }
+  },
+  "interpretation_contract": {
+    "price": "asking price, not transaction price",
+    "currency": "operational Toman; source status may remain toman_assumed_unconfirmed",
+    "listing_activity": "platform listing activity; not physical inventory, liquidity or absorption",
+    "model_outputs": "observational/predictive, not causal",
+    "segmentation": "method-aware descriptive market types unless accepted clustering gates support stronger wording"
+  }
+}

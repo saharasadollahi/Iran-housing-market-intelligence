@@ -1,0 +1,10 @@
+check_id,category,actual,expected,status,critical,notes
+statistical_method_map_nonempty,final_reporting,14,>0,PASS,true,""
+robustness_matrix_nonempty,final_reporting,8,>0,PASS,true,""
+readiness_matrix_nonempty,final_reporting,26,>0,PASS,true,""
+statistical_design_summary_nonempty,final_reporting,18,>0,PASS,true,""
+readiness_has_no_fail,final_reporting,0,0,PASS,true,REVIEW is allowed for documented non-critical limitations such as source-unconfirmed currency; FAIL means required evidence is missing.
+currency_review_preserved,semantic_contract,REVIEW,PASS or REVIEW,PASS,true,Do not force currency to PASS merely for presentation; toman_assumed_unconfirmed may remain a documented REVIEW state.
+segmentation_claim_guard,semantic_contract,rule_based_descriptive_typology,final wording matches accepted segmentation method,PASS,true,A rule-based/descriptive final release must not be relabeled as K-means clustering.
+referenced_evidence_paths_resolve,lineage,0,0,PASS,false,Missing references: none
+documentation_only_contract,method,no model fitting or metric recomputation,documentation-only,PASS,true,"This module reads accepted artifacts and builds governance tables only; it does not modify Silver, Gold, models, dashboard logic or analytical estimates."
